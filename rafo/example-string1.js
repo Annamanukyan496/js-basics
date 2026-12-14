@@ -177,37 +177,40 @@
 // console.log(val);
 
 
-const quoteStart = 'Don't judge each day by the harvest you reap ';
-const quoteEnd = 'The quote is 63 characters long. I do not like green eggs and ham';
+// const quoteStart = 'Don't judge each day by the harvest you reap ';
+// const quoteEnd = 'The quote is 63 characters long. I do not like green eggs and ham';
                
 
 
-const bill = "8500";
-const tipPercent = "10";
-const deliveryFee = 500;
 
-const bill1 = Number(bill);
-const tipPercent1 = Number(tipPercent);
+// const bill = "8500";
+// const tipPercent = "10";
+// const deliveryFee = 500;
 
-const percent = bill1 * tipPercent1/100;
-const sum = bill1 + percent + deliveryFee;
-
-console.log(sum);
+// const bill1 = Number(bill);
+// const tipPercent1 = Number(tipPercent);
 
 
+// const percent = bill1 * tipPercent1/100;
+// const sum = bill1 + percent + deliveryFee ;
+// const result = `Ընդհանուր վճարման գումարը՝ ${sum} դրամ`;
+
+// console.log(result);
 
 
-const hourlyRate = "2500";
-const hoursWorked = "8";
-const taxPercent = 20;
 
-const hourlyRate1 = Number(hourlyRate);
-const hoursWorked1 = Number (hoursWorked);
+// const hourlyRate = "2500";
+// const hoursWorked = "8";
+// const taxPercent = 20;
 
-const percent = hourlyRate1 * hoursWorked1 * taxPercent/100;
-const sum = hourlyRate1 * hoursWorked1 - percent;
+// const hourlyRate1 = Number(hourlyRate);
+// const hoursWorked1 = Number (hoursWorked);
 
-console.log(sum);
+// const percent = hourlyRate1 * hoursWorked1 * taxPercent/100;
+// const sum = hourlyRate1 * hoursWorked1 - percent;
+// const result = `Մաքուր աշխատավարձը՝ ${sum} դրամ`;
+
+// console.log(result);
 
 
 
@@ -219,7 +222,8 @@ const usdAmount1 = Number(usdAmount);
 const exchangeRate1 = Number(exchangeRate);
 
 const multiply = exchangeRate * usdAmount - commission;
+const res = `Դուք կստանաք ${multiply} դրամ`
 
-console.log(multiply);
+console.log(res);
 
 
