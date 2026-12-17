@@ -177,12 +177,6 @@
 // console.log(val);
 
 
-// const quoteStart = 'Don't judge each day by the harvest you reap ';
-// const quoteEnd = 'The quote is 63 characters long. I do not like green eggs and ham';
-               
-
-
-
 // const bill = "8500";
 // const tipPercent = "10";
 // const deliveryFee = 500;
@@ -214,16 +208,113 @@
 
 
 
-const usdAmount = "120";
-const exchangeRate = "390";
-const commission = 800;
+// const usdAmount = "120";
+// const exchangeRate = "390";
+// const commission = 800;
 
-const usdAmount1 = Number(usdAmount);
-const exchangeRate1 = Number(exchangeRate);
+// const usdAmount1 = Number(usdAmount);
+// const exchangeRate1 = Number(exchangeRate);
 
-const multiply = exchangeRate * usdAmount - commission;
-const res = `Դուք կստանաք ${multiply} դրամ`
+// const multiply = exchangeRate * usdAmount - commission;
+// const res = `Դուք կստանաք ${multiply} դրամ`
 
-console.log(res);
+// console.log(res);
 
 
+
+//  կիսատ թողած առաջադրանք
+const quoteStart = "Don't judge each day by the harvest you reap. ";
+const quoteEnd = "The quote is 63 characters long. I do not like green eggs and ham";           
+const finalQuote = quoteStart + quoteEnd;
+console.log(finalQuote);
+
+
+
+
+
+// // 1 ին առաջադրանք
+// const baseFare = "600";
+// const distanceKm = "12";
+// const pricePerKm = 100;
+
+
+// const baseFare1 = Number(baseFare);
+// const distanceKm1 = Number(distanceKm);
+
+// const extrakm = distanceKm1 - 2;
+
+// const multiply = extrakm * pricePerKm + baseFare1;
+// const res = `Ուղևորության արժեքը՝ ${multiply} դրամ `;
+// console.log(res);
+
+
+
+
+
+//    2րդ առաջադրանք
+//   const productPrice = "150000";
+//   const downPayment = "30000";
+//   const months = "12";
+//   const totalInterest = 12000;
+
+//   const productPrice1 = Number(productPrice);
+//   const downPayment1 = Number(downPayment);
+//   const months1 = Number(months)
+
+//   const sub = productPrice1 - downPayment1;
+//   const sum = sub + totalInterest;
+//   const division = sum / months1;
+//   const res = `Ամսական վճարը կազմում է ${division} դրամ`;
+//   console.log(res);
+
+
+
+
+// 3րդ առաջադրանք
+//  const electricity = "4500";
+//  const water = "1200";
+//  const gas = "6300";
+//  const roommates = "3";
+
+//  const electricity1 = Number(electricity);
+//  const water1 = Number(water);
+//  const gas1 = Number(gas);
+//  const roommates1 = Number(roommates)
+
+
+//  const sum = electricity1 + water1 + gas1;
+//  const division = sum / roommates1;
+//  const res = `Ընդհանուր ${sum} դրամ, յուրաքանչյուրին ${division} դրամ`;
+ 
+//  console.log(res);
+
+
+
+
+// 4րդ առաջադրանք 
+// const distance = "250";
+// const consumptionPer100Km = "8";
+// const fuelPrice = 520;
+
+// const distance1 = Number(distance);
+// const consumptionPer100Km1 = Number(consumptionPer100Km);
+ 
+// const consumptionPer = distance * consumptionPer100Km1 / 100;
+// const multiply = consumptionPer * fuelPrice;
+// const res = `Ծախսվել է ${consumptionPer} լիտր վառելիք, արժեքը ${multiply} դրամ`
+
+// console.log(res);
+
+
+
+
+// 5րդ առաջադրանք 
+//  const price = "4000";
+//  const discountPercent = 15;
+ 
+//  const price1 = Number(price);
+//  const percent = price1 * discountPercent / 100;
+//  const sub = price1 - percent;
+//  const res = `Վերջնական գինը ${sub}դրամ`;
+
+//  console.log(res);
